@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>حاسبة التكامل المحدد</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1 class="title">حاسبة التكامل المحدد</h1>
+
+<div class="box">
+
+    <label>الدالة الرياضية:</label>
+    <input id="func" placeholder="مثال: x*x + 3*x">
+
+    <label>الحد الأدنى:</label>
+    <input id="a" type="number" placeholder="a">
+
+    <label>الحد الأعلى:</label>
+    <input id="b" type="number" placeholder="b">
+
+    <label>عدد النقاط (الدقة):</label>
+    <input id="steps" type="number" value="10000">
+
+    <button onclick="calc()">احسب التكامل</button>
+
+    <button class="copy-btn" onclick="copyResult()">نسخ النتيجة</button>
+    <button class="download-btn" onclick="downloadJSON()">تحميل النتيجة</button>
+
+    <div id="result" class="result"></div>
+
+</div>
+
+<h2 class="subtitle">الرسم البياني:</h2>
+<canvas id="graph" width="400" height="250"></canvas>
+
+<h2 class="subtitle">خطوات الحل:</h2>
+<div id="stepsBox" class="steps"></div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
